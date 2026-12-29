@@ -185,6 +185,8 @@ def _register() -> None:
     encoder_swa_replay.register_hooks()
     encoder_swa_worker.register_hooks()
     from hcu_sglang import prefill_admission, prefill_memory_budget, prefill_request
+    from hcu_sglang import prefill_interval
+    prefill_interval.register_hooks()
     prefill_admission.register_hooks()
     prefill_memory_budget.register_hooks()
     prefill_request.register_hooks()

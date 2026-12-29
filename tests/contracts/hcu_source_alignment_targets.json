@@ -591,6 +591,7 @@
     "sglang.srt.managers.schedule_policy.PrefillAdder",
     "sglang.srt.managers.scheduler.Scheduler.__init__",
     "sglang.srt.managers.scheduler.Scheduler._maybe_namespace_elastic_radix_cache",
+    "sglang.srt.managers.scheduler.Scheduler._should_defer_prefill",
     "sglang.srt.managers.scheduler.Scheduler.get_new_batch_prefill",
     "sglang.srt.managers.scheduler.Scheduler.handle_embedding_request",
     "sglang.srt.managers.scheduler.Scheduler.handle_generate_request",
